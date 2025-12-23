@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Expense Tracker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Main.css">
+</head>
+<body>
+<header class="main-header">
+  <h5>Expense Tracker</h5>
+  <span id="welcome"></span>
+</header>
+<div class="summary-cards">
+  <div class="summary-card income">
+    <p>Monthly Income</p>
+    <h3>₹ <span id="monthlyIncomeDisplay">0</span></h3>
+  </div>
+  <div class="summary-card expense">
+    <p>Total Expense</p>
+    <h3>₹ <span id="totalExpense">0</span></h3>
+  </div>
+  <div class="summary-card balance">
+    <p>Balance</p>
+    <h3>₹ <span id="balance">0</span></h3>
+  </div>
+</div>
+<div class="input-card">
+  <input type="date" id="date">
+  <input type="number" id="amount" placeholder="Amount">
+  <select id="type">
+    <option value="">Select</option>
+    <option value="income">Extra Income</option>
+    <option value="expense">Expense</option>
+  </select>
+  <button id="add-button">Add</button>
+</div>
+<table class="transaction-table">
+  <thead>
+    <tr>
+      <th>Date</th>
+      <th>Type</th>
+      <th>Amount</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody id="tableBody"></tbody>
+</table>
+<script src="Main.js"></script>
+</body>
+</html>
+
+

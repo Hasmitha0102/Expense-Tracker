@@ -1,0 +1,39 @@
+body {
+  font-family: "Comfortaa", sans-serif;
+}
+.home-header {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  font-weight: 700;
+  color: rgb(101,177,215);
+}
+.parent {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+.solid-circle {
+  height: 750px;
+  width: 750px;
+  background: rgb(101,177,215);
+  border-radius: 50%;
+  position: absolute;
+  right: -300px;
+  top: -10px;
+}
+#Name {
+  color: rgb(101,177,215);
+  font-size: 70px;
+}
+.main-content {
+  margin-left: 40px;
+  width: 320px;
+}
+.login-btn {
+  background: rgb(101,177,215);
+  color: white;
+  width: 100%;
+}

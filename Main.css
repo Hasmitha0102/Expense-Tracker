@@ -1,0 +1,72 @@
+body {
+  font-family: "Comfortaa", sans-serif;
+  background: #f5f7fa;
+}
+.main-header {
+  background: rgb(101,177,215);
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+}
+.summary-cards {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+.summary-card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+.income { background: #4caf50; }
+.expense { background: #f44336; }
+.balance { background: #2196f3; }
+.input-card {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  gap: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.input-card input,
+.input-card select {
+  flex: 1;
+  padding: 8px;
+}
+#add-button {
+  background: rgb(101,177,215);
+  color: white;
+  border: none;
+  padding: 0 20px;
+  border-radius: 8px;
+}
+.transaction-table {
+  width: 95%;
+  margin: 20px auto;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.transaction-table th,
+.transaction-table td {
+  padding: 12px;
+  text-align: center;
+}
+.transaction-table thead {
+  background: rgb(101,177,215);
+  color: white;
+}
+.transaction-table button {
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 10px;
+}
+
